@@ -4,6 +4,8 @@
 
 打开<https://submit.vtbs.moe/>并等待页面加载（根据网络情况有时可能需要较长时间）
 
+[可选但推荐这么做] 点击`登陆`按钮，并登陆您的github账号（此操作将有助于您第一时间收到审核邮件并进行修改）
+
 如果您添加个人势vtb，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节
 
 如果您添加社团，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89#%E6%9F%A5%E9%87%8D)→[创建并提交社团]章节
@@ -12,12 +14,9 @@
 
 ## 查重
 
-在左下角Panel菜单下的搜索框内输入待添加的vtb（或社团）的ID，若无结果请继续下一步
-
+在左下角`Panel`菜单下的搜索框内输入待添加的vtb（或社团）的ID，若无结果请继续下一步
 
 ## 创建并提交vtb
-
-[可选] 点击`登陆`按钮，并登陆您的github账号（此操作将有助于您第一时间收到审核邮件并进行修改）
 
 点击左下角`新建`按钮
 
