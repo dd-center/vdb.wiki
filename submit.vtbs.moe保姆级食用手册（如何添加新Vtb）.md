@@ -4,11 +4,11 @@
 
 打开<https://submit.vtbs.moe/>并等待页面加载（根据网络情况有时可能需要较长时间）
 
-如果您添加个人势vtb，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节
+如果您添加个人势vtb，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节
 
 如果您添加社团，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交社团]章节
 
-如果您添加有社团的vtb，请先查找是否存在对应的社团，**若不存在社团，请执行上面的添加社团流程（不需要再执行这步）**，否则请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节（请把`社团名`填入`所属社团`）
+如果您添加有社团的vtb，请先查找是否存在对应的社团，**若不存在社团，请执行上面的添加社团流程（不需要再执行这步）**，否则请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节（请把`社团名`填入`所属社团`）
 
 ## 查重
 
