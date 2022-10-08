@@ -1,16 +1,21 @@
 本Wiki将会以保姆级的操作指南详细介绍如何向<https://vtbs.moe>提交新的vtb
 
-## 查重
-
-首先打开<https://vtbs.moe/>并等待页面加载（根据网络情况有时可能需要较长时间），在右下角搜索框内输入待添加的vtb的ID，若无结果请继续下一步
-
 ## 准备工作
 
 打开<https://submit.vtbs.moe/>并等待页面加载（根据网络情况有时可能需要较长时间）
 
-如果您添加个人势vtb，请查阅[创建并提交单个个人势vtb](https://github.com/dd-center/vdb/wiki/_new#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4%E5%8D%95%E4%B8%AA%E4%B8%AA%E4%BA%BA%E5%8A%BFvtb)章节
+如果您添加个人势vtb，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节
 
-## 创建并提交单个个人势vtb
+如果您添加社团，请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交社团]章节
+
+如果您添加有社团的vtb，请先查找是否存在对应的社团，**若不存在社团，请执行上面的添加社团流程（不需要再执行这步）**，否则请查阅[查重](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E6%9F%A5%E9%87%8D)→[创建并提交vtb](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89/_edit#%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%8F%90%E4%BA%A4vtb)章节（请把`社团名`填入`所属社团`）
+
+## 查重
+
+首先打开<https://vtbs.moe/>并等待页面加载（根据网络情况有时可能需要较长时间），在右下角搜索框内输入待添加的vtb（或社团）的ID，若无结果请继续下一步
+
+
+## 创建并提交vtb
 
 [可选] 点击`登陆`按钮，并登陆您的github账号（此操作将有助于您第一时间收到审核邮件并进行修改）
 
@@ -30,7 +35,7 @@
 
 如果VTB有其他平台的账号，请点击`添加账号`按钮并重复上一步骤（**海外VTB建议完善外网账号**）
 
-个人势VTB不需要动`所属社团`
+个人势VTB请将`所属社团`留空，有社团的vtb请填入标准的、已收录的社团名（未收录社团的请先执行添加社团操作，社团不达标的作为个人势收录）
 
 拉到最下面，点一下`保存`
 
@@ -42,4 +47,4 @@
 
 如果需要再次提交vtb，请**刷新网页**后重复上述操作，不要直接前往新建菜单
 
-![image](https://user-images.githubusercontent.com/62653664/194686560-c0c42fdf-7e77-4fda-b100-54633a6afcd3.png)
+![image](https://user-images.githubusercontent.com/62653664/194687093-6f08cbd7-7cfd-45cb-925f-dcb47609c6c1.png)
