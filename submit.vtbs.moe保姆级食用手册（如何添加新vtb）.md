@@ -1,4 +1,4 @@
-本Wiki将会以保姆级的操作指南详细介绍如何向<https://vtbs.moe>提交新的vtb
+本Wiki将会以保姆级的操作指南详细介绍如何向<https://vtbs.moe>（以及vdb下游项目）提交新的vtb
 
 ## 准备工作
 
