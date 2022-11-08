@@ -24,6 +24,8 @@
 
 在左下角`Panel`菜单下的搜索框内输入待添加的vtb（或社团）的ID，若无结果请继续下一步
 
+请在<submit.vtbs.moe>搜索而不是<vtbs.moe>
+
 ## 创建并提交vtb
 
 ![image](https://user-images.githubusercontent.com/62653664/194687093-6f08cbd7-7cfd-45cb-925f-dcb47609c6c1.png)
