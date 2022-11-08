@@ -1,5 +1,13 @@
 本Wiki将会以保姆级的操作指南详细介绍如何向<https://vtbs.moe>（以及vdb下游项目）提交新的vtb
 
+## 收录与删除标准
+
+请参考<https://github.com/dd-center/vdb/tree/master/docs>
+
+如有例外情况，请通过[issue](https://github.com/dd-center/vdb/issues/new)提出，我们会人工复核例外情况。
+
+请注意，所有的提交会在经过人工审核后生效，并非实时更新。
+
 ## 准备工作
 
 打开<https://submit.vtbs.moe/>并等待页面加载（根据网络情况有时可能需要较长时间）
