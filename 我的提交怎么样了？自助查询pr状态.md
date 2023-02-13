@@ -42,3 +42,8 @@
 ## 提交通过后会发生什么
 
 这名 VTB 的相关公开信息会被记录在数据库内，这些信息会公开给其他人使用
+
+
+## 推荐阅读
+
+[submit.vtbs.moe保姆级食用手册](https://github.com/dd-center/vdb/wiki/submit.vtbs.moe%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%A3%9F%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%88%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0%E6%96%B0Vtb%EF%BC%89)
